@@ -1,0 +1,12 @@
+{
+  "name": "LIBER ARBOR — The Esoteric Knowledge Engine",
+  "short_name": "Liber Arbor",
+  "description": "Mappa interattiva dell'Albero della Vita, Qabalah, Sepher Yetzirah e Tarot di Thoth.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090A0F",
+  "theme_color": "#090A0F",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
